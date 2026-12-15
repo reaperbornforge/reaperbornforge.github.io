@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-12-15",
   "source": "Espelha os PDFs em assets/cv/. Edite aqui e rode node tools/build-resumes.mjs para regenerar en.html e pt.html.",
   "en": {
     "lang": "en",
@@ -10,16 +10,15 @@
       "otherHref": "pt.html",
       "title": "Resume"
     },
-    "headline": "Game Designer | Gameplay Systems & F2P Economy | Unity",
-    "contact": "Brazil | Remote / International",
+    "headline": "Game Designer | Systems, Economy & Gameplay | Unity & C#",
+    "contact": "Brazil | Remote / Relocation",
     "summaryTitle": "SUMMARY",
-    "summary": "Game Designer with hands-on Unity implementation, focused on gameplay systems, progression and F2P economy. Published a free-to-play mobile game on Google Play as sole designer and developer, co-founded and designed a tactical multiplayer RPG with an active Steam page, and built a playable 2D action-platformer prologue. Works from GDD to Unity prototype, playtest and balance iteration. Independent developer since 2022; targeting junior-to-mid Game Designer roles, remote.",
+    "summary": "Game Designer focused on gameplay systems, progression and free-to-play economy, with hands-on Unity implementation from GDD to prototype, playtest and balance iteration. Published a F2P mobile game on Google Play as sole designer and developer (three-currency economy, 10-tier pass, energy and daily missions), co-founded and designed a tactical multiplayer RPG with a Steam page open for wishlists, balanced an idle-game economy through simulation, and built a playable 2D action-platformer prologue. Independent developer since 2022; targeting junior Game Designer, Systems Designer and Gameplay Designer roles, remote or with relocation.",
     "skillsTitle": "SKILLS",
     "skills": [
-      "Design: Systems design; economy and progression design; F2P monetization (IAP, rewarded ads, passes); combat and ability design; level design; balancing; GDD writing; tooltip and localization audits (EN/PT-BR)",
-      "Technical: Unity and C# gameplay programming with AI assistance, ScriptableObjects, Firebase Firestore, Unity IAP and Ads, WebGL builds, Git, grey-box prototyping; Photon PUN2 (Fusion migration in progress)",
-      "Production & QA: Playtesting, bug reproduction, regression testing, balance validation by simulation; Figma (wireframes), Trello (work organization)",
-      "AI workflows: AI-assisted programming and art; multi-agent orchestration in OpenMausBot (teams of 4–5 agents on Gemini, Claude Code, Codex and Qwen)",
+      "Design: Systems design; economy and progression design; F2P monetization (IAP, rewarded ads, passes); balancing and balance validation by simulation; gameplay, combat and ability design; level design; GDD writing; tooltip and localization audits (EN/PT-BR)",
+      "Technical: Unity and C# gameplay programming with AI assistance, ScriptableObjects, Firebase Firestore, Unity IAP and Ads, WebGL builds, Git, spreadsheets, grey-box prototyping; Photon PUN2",
+      "Production & QA: Playtesting, bug reproduction, regression testing; Figma (wireframes), Trello (work organization)",
       "Languages: Portuguese (native) | English (full professional)"
     ],
     "projectsTitle": "GAME DEVELOPMENT PROJECTS (Reaperborn Forge, independent studio)",
@@ -31,9 +30,20 @@
         "period": "Jan 2025 – Present",
         "meta": "F2P arcade volleyball, live on Google Play since June 2025 | Unity, Firebase Firestore, Unity IAP, Unity Ads",
         "bullets": [
-          "Designed a three-currency economy (Coins, Gems, Energy): win rewards of 50–100 coins vs normal AI and 100–250 vs higher difficulty, a +200 first-win-of-the-day bonus, rarity-tiered cosmetics (Epic and Legendary gems-only), a Starter Pack and a 10-tier Volley Pass (free and premium tracks).",
+          "Designed a three-currency economy (Coins, Gems, Energy): 4 AI difficulty levels with rewards scaling per point scored plus a win bonus, a +100 first-win-of-the-day bonus, win-streak multiplier (up to +50%), energy regenerating every 30 min, rarity-tiered cosmetics, a Starter Pack and a 10-tier Volley Pass gated by play goals.",
           "Implemented per-account persistence with Firebase Firestore, plus Unity IAP and rewarded ads with one-time offers and anti-repurchase logic.",
           "Oct 2026 rework (v1.3.x): new-player onboarding with anonymous sign-in, reworked reward and energy economy, daily missions, AI difficulty tuning, a new UI theme and functional local multiplayer (online not yet)."
+        ]
+      },
+      {
+        "name": "Tiny Ruins Tycoon",
+        "url": "/projects/tiny-ruins-tycoon/",
+        "role": "Game Designer & Unity Developer (solo)",
+        "period": "2024 – Present",
+        "meta": "Cozy idle/management vertical slice, 3 of 5 planned eras playable | Unity 6, C#, ScriptableObjects | itch.io",
+        "bullets": [
+          "Found and fixed an inverted cost curve: production grew ~1.316x per level against a 1.15x cost multiplier, so one building's payback fell from ~61 s to ~9 s by level 15. Raised the multiplier to ~1.38 (payback now climbs from ~61 s to ~118 s), through simulation and balancing math. Simulation result, not yet validated with external players.",
+          "Replaced two stacking speed floors (4x and 10x, combined 40x) with a single combined floor, closing a latent exploit."
         ]
       },
       {
@@ -46,18 +56,7 @@
           "Designed a five-class roster with parameterized abilities, a cross-class debuff system (Fire, Frost, Venom, Shadow, Arcane) and the Sliver build system (four ability slots, each from any class).",
           "Designed destructible terrain as a tactical resource: Critical hits widen the destruction radius, while support, buff and control abilities destroy none. Set the mana curve (starts at 1, +1 per round, cap 10).",
           "Audited ability tooltips: found 8 damage abilities that hid their numbers and raised Portuguese coverage from 23 to 151 entries.",
-          "Delivered the full GDD (systems, abilities, economy), a playable WebGL alpha and an active Steam page."
-        ]
-      },
-      {
-        "name": "Tiny Ruins Tycoon",
-        "url": "/projects/tiny-ruins-tycoon/",
-        "role": "Game Designer & Unity Developer (solo)",
-        "period": "2024 – Present",
-        "meta": "Cozy idle/management vertical slice, 3 of 5 planned eras playable | Unity 6, C#, ScriptableObjects | itch.io",
-        "bullets": [
-          "Found and fixed an inverted cost curve: production grew ~1.316x per level against a 1.15x cost multiplier, so one building's payback fell from ~61 s to ~9 s by level 15. Raised the multiplier to ~1.38 (payback now climbs from ~61 s to ~118 s), through simulation and balancing math.",
-          "Replaced two stacking speed floors (4x and 10x, combined 40x) with a single combined floor, closing a latent exploit."
+          "Delivered the full GDD (systems, abilities, economy), a playable WebGL alpha and a Steam page open for wishlists."
         ]
       },
       {
@@ -67,19 +66,9 @@
         "period": "2026 – Present",
         "meta": "2D action-platformer | Unity, HTML5 (browser) | itch.io, in development",
         "bullets": [
-          "Built a playable prologue (EN/PT): four stages, five enemy types, two boss fights, three difficulty levels, ~21 minutes for a first full run.",
-          "Level design from paper to playable: telegraphed hazards, enemies that each demand a different answer, a per-stage countdown clock and mobility upgrades bought with enemy fragments.",
+          "Designed the full game: a time-travel story across five historical eras, six three-phase bosses (five corrupted era bosses plus the final AI) and five mini-bosses, each boss unlocking one of five watch abilities used in combat.",
+          "Built and published a playable prologue (EN/PT, three difficulty levels) and completed the Egypt era; level design from paper to playable with telegraphed hazards, enemies that each demand a different answer and a per-stage countdown clock.",
           "Split stamina (punches, jumps, dashes) from separate ranged-attack charges so attacking never removes the option to dash away; revised several mechanics against the GDD after playtests."
-        ]
-      },
-      {
-        "name": "Sharp Memories",
-        "url": "/",
-        "role": "Writer & Designer (solo)",
-        "period": "Paused",
-        "meta": "Original gothic mystery visual novel, not in active development",
-        "bullets": [
-          "Wrote the full story start to finish: four-act screenplay set in London (1777 and decades later) with defined character arcs. All art produced with AI tools."
         ]
       }
     ],
@@ -98,83 +87,72 @@
       "otherHref": "en.html",
       "title": "Currículo"
     },
-    "headline": "Game Designer | Sistemas de Gameplay & Economia F2P | Unity",
-    "contact": "Brasil | Remoto / Internacional",
+    "headline": "Game Designer | Sistemas, Economia e Gameplay | Unity e C#",
+    "contact": "Brasil | Remoto / Relocação",
     "summaryTitle": "RESUMO",
-    "summary": "Game Designer com implementação prática em Unity, focado em sistemas de gameplay, progressão e economia F2P. Publicou na Google Play, como único designer e desenvolvedor, um jogo mobile free-to-play, cofundou e projetou um RPG tático multiplayer com página ativa na Steam e construiu o prólogo jogável de um action-platformer 2D. Trabalha do GDD ao protótipo em Unity, com playtest e iteração de balanceamento. Desenvolvedor independente desde 2022; busca vagas de Game Designer júnior a pleno, remotas.",
+    "summary": "Game Designer focado em sistemas de gameplay, progressão e economia free-to-play, com implementação prática em Unity do GDD ao protótipo, playtest e iteração de balanceamento. Publiquei um jogo mobile F2P na Google Play como único designer e desenvolvedor (economia de três moedas, passe de 10 níveis, energia e missões diárias), cofundei e projetei um RPG tático multiplayer com página na Steam aberta para wishlists, balanceei a economia de um jogo idle por simulação e construí um prólogo jogável de plataforma de ação 2D. Desenvolvedor independente desde 2022; buscando vagas júnior de Game Designer, Systems Designer e Gameplay Designer, remotas ou com relocação.",
     "skillsTitle": "COMPETÊNCIAS",
     "skills": [
-      "Design: Design de sistemas; economia e progressão; monetização F2P (IAP, anúncios recompensados, passes); design de combate e habilidades; level design; balanceamento; redação de GDD; auditoria de tooltips e localização (EN/PT-BR)",
-      "Técnico: Programação de gameplay em Unity e C# com apoio de IA, ScriptableObjects, Firebase Firestore, Unity IAP e Ads, builds WebGL, Git, prototipagem em grey-box; Photon PUN2 (migração para Fusion em andamento)",
-      "Produção & QA: Playtest, reprodução de bugs, testes de regressão, validação de balanceamento por simulação; Figma (wireframes), Trello (organização do trabalho)",
-      "Fluxos com IA: Programação e arte assistidas por IA; orquestração multiagente no OpenMausBot (equipes de 4–5 agentes em Gemini, Claude Code, Codex e Qwen)",
+      "Design: Design de sistemas; design de economia e progressão; monetização F2P (IAP, anúncios recompensados, passes); balanceamento e validação por simulação; design de gameplay, combate e habilidades; level design; escrita de GDD; auditoria de tooltips e localização (EN/PT-BR)",
+      "Técnico: Programação de gameplay em Unity e C# com assistência de IA, ScriptableObjects, Firebase Firestore, Unity IAP e Ads, builds WebGL, Git, planilhas, prototipação grey-box; Photon PUN2",
+      "Produção e QA: Playtesting, reprodução de bugs, testes de regressão; Figma (wireframes), Trello (organização do trabalho)",
       "Idiomas: Português (nativo) | Inglês (profissional completo)"
     ],
-    "projectsTitle": "PROJETOS DE DESENVOLVIMENTO DE JOGOS (Reaperborn Forge, estúdio independente)",
+    "projectsTitle": "PROJETOS DE JOGOS (Reaperborn Forge, estúdio independente)",
     "projects": [
       {
         "name": "Head Volley Clash",
         "url": "/projects/head-volley-clash/",
-        "role": "Game Designer & Unity Developer (solo)",
-        "period": "Jan 2025 – Presente",
-        "meta": "Vôlei arcade F2P, no ar na Google Play desde jun/2025 | Unity, Firebase Firestore, Unity IAP, Unity Ads",
+        "role": "Game Designer e Desenvolvedor Unity (solo)",
+        "period": "jan 2025 – atual",
+        "meta": "Vôlei arcade F2P, na Google Play desde junho de 2025 | Unity, Firebase Firestore, Unity IAP, Unity Ads",
         "bullets": [
-          "Projetou uma economia de três moedas (Coins, Gems, Energia): vitória rende 50–100 moedas contra a IA normal e 100–250 em dificuldade maior, bônus de +200 na primeira vitória do dia, cosméticos por raridade (Épico e Lendário só com gemas), Starter Pack e Volley Pass de 10 níveis (trilhas gratuita e premium).",
-          "Implementou persistência por conta com Firebase Firestore, além de Unity IAP e anúncios recompensados com ofertas únicas e lógica anti-recompra.",
-          "Rework de out/2026 (v1.3.x): onboarding de novos jogadores com login anônimo, economia de recompensas e energia revisada, missões diárias, ajuste da dificuldade da IA, novo tema de UI e multiplayer local funcional (online ainda não)."
-        ]
-      },
-      {
-        "name": "Legacy of Allard",
-        "url": "/projects/legacy-of-allard/",
-        "role": "Game Designer & Unity Developer (Cofundador)",
-        "period": "Mai 2022 – Presente",
-        "meta": "RPG tático multiplayer por turnos | PC | Unity, Photon PUN2; backend a cargo do cofundador",
-        "bullets": [
-          "Projetou um elenco de cinco classes com habilidades parametrizadas, um sistema de debuffs entre classes (Fire, Frost, Venom, Shadow, Arcane) e o sistema de build Sliver (quatro slots de habilidade, cada um de qualquer classe).",
-          "Projetou terreno destrutível como recurso tático: o Critical amplia o raio de destruição, enquanto habilidades de suporte, buff e controle não destroem nada. Definiu a curva de mana (começa em 1, +1 por rodada, teto 10).",
-          "Auditou os tooltips de habilidades: encontrou 8 habilidades de dano que não mostravam o número e elevou a cobertura em português de 23 para 151 entradas.",
-          "Entregou o GDD completo (sistemas, habilidades, economia), uma alpha WebGL jogável e página ativa na Steam."
+          "Projetei uma economia de três moedas (Coins, Gems, Energy): 4 níveis de dificuldade da IA com recompensa por ponto marcado mais bônus de vitória, bônus de +100 na primeira vitória do dia, multiplicador de sequência de vitórias (até +50%), energia que regenera a cada 30 min, cosméticos por raridade, um Starter Pack e um Volley Pass de 10 níveis liberado por metas de jogo.",
+          "Implementei persistência por conta com Firebase Firestore, além de Unity IAP e anúncios recompensados com ofertas únicas e lógica contra recompra.",
+          "Rework de out 2026 (v1.3.x): onboarding de novos jogadores com login anônimo, economia de recompensas e energia refeita, missões diárias, ajuste de dificuldade da IA, novo tema de UI e multiplayer local funcional (online ainda não)."
         ]
       },
       {
         "name": "Tiny Ruins Tycoon",
         "url": "/projects/tiny-ruins-tycoon/",
-        "role": "Game Designer & Unity Developer (solo)",
-        "period": "2024 – Presente",
-        "meta": "Vertical slice de idle/management aconchegante, 3 de 5 eras jogáveis | Unity 6, C#, ScriptableObjects | itch.io",
+        "role": "Game Designer e Desenvolvedor Unity (solo)",
+        "period": "2024 – atual",
+        "meta": "Vertical slice idle/gestão cozy, 3 de 5 eras planejadas jogáveis | Unity 6, C#, ScriptableObjects | itch.io",
         "bullets": [
-          "Identificou e corrigiu uma curva de custo invertida: a produção crescia ~1,316x por nível contra um multiplicador de custo de 1,15x, e o retorno de uma construção caía de ~61 s para ~9 s no nível 15. Elevou o multiplicador para ~1,38 (o retorno agora sobe de ~61 s para ~118 s), via simulação e matemática de balanceamento.",
-          "Substituiu dois pisos de velocidade acumuláveis (4x e 10x, combinados 40x) por um único piso combinado, fechando uma brecha latente de exploit."
+          "Encontrei e corrigi uma curva de custo invertida: a produção crescia ~1,316x por nível contra um multiplicador de custo de 1,15x, então o retorno de um prédio caía de ~61 s para ~9 s no nível 15. Elevei o multiplicador para ~1,38 (o retorno agora sobe de ~61 s para ~118 s), com simulação e matemática de balanceamento. Resultado de simulação, ainda sem validação com jogadores externos.",
+          "Troquei dois pisos de velocidade que se acumulavam (4x e 10x, juntos 40x) por um piso único combinado, fechando um exploit latente."
+        ]
+      },
+      {
+        "name": "Legacy of Allard",
+        "url": "/projects/legacy-of-allard/",
+        "role": "Game Designer e Desenvolvedor Unity (cofundador)",
+        "period": "mai 2022 – atual",
+        "meta": "RPG tático multiplayer por turnos | PC | Unity, Photon PUN2; backend pelo cofundador",
+        "bullets": [
+          "Projetei um elenco de cinco classes com habilidades parametrizadas, um sistema de debuffs entre classes (Fire, Frost, Venom, Shadow, Arcane) e o sistema de build Sliver (quatro espaços de habilidade, cada um de qualquer classe).",
+          "Projetei o terreno destrutível como recurso tático: acertos críticos ampliam o raio de destruição, enquanto habilidades de suporte, buff e controle não destroem nada. Defini a curva de mana (começa em 1, +1 por rodada, limite 10).",
+          "Auditei os tooltips de habilidades: encontrei 8 habilidades de dano que escondiam seus números e ampliei a cobertura em português de 23 para 151 entradas.",
+          "Entreguei o GDD completo (sistemas, habilidades, economia), um alpha jogável em WebGL e a página na Steam aberta para wishlists."
         ]
       },
       {
         "name": "Escape Adventure",
         "url": "/projects/escape-adventure/",
-        "role": "Game Designer & Unity Developer (solo)",
-        "period": "2026 – Presente",
-        "meta": "Action-platformer 2D | Unity, HTML5 (navegador) | itch.io, em desenvolvimento",
+        "role": "Game Designer e Desenvolvedor Unity (solo)",
+        "period": "2026 – atual",
+        "meta": "Plataforma de ação 2D | Unity, HTML5 (navegador) | itch.io, em desenvolvimento",
         "bullets": [
-          "Construiu um prólogo jogável (EN/PT): quatro fases, cinco tipos de inimigo, dois chefes, três níveis de dificuldade, cerca de 21 minutos na primeira jogada completa.",
-          "Level design do papel ao jogável: hazards telegrafados, inimigos que exigem respostas diferentes, contagem regressiva por fase e upgrades de mobilidade comprados com fragmentos de inimigos.",
-          "Separou a stamina (socos, pulos, dashes) das cargas do ataque à distância, para que atacar nunca tire a opção de escapar; revisou várias mecânicas em relação ao GDD após playtests."
-        ]
-      },
-      {
-        "name": "Sharp Memories",
-        "url": "/",
-        "role": "Roteirista & Designer (solo)",
-        "period": "Pausado",
-        "meta": "Visual novel de mistério gótico autoral, sem desenvolvimento ativo no momento",
-        "bullets": [
-          "Escreveu a história completa, do início ao fim: roteiro em quatro atos ambientado em Londres (1777 e décadas depois), com arcos de personagem definidos. Toda a arte produzida com ferramentas de IA."
+          "Projetei o jogo completo: uma história de viagem no tempo por cinco eras históricas, seis chefes de três fases (cinco chefes de era corrompidos mais a IA final) e cinco mini-chefes, cada chefe liberando uma das cinco habilidades do relógio usadas em combate.",
+          "Construí e publiquei um prólogo jogável (EN/PT, três dificuldades) e concluí a era do Egito; level design do papel ao jogável, com perigos sinalizados, inimigos que pedem respostas diferentes e cronômetro por fase.",
+          "Separei a stamina (socos, pulos, dashes) das cargas de ataque à distância, para que atacar nunca tire a opção de fugir com dash; revisei várias mecânicas contra o GDD depois de playtests."
         ]
       }
     ],
-    "eduTitle": "FORMAÇÃO & CERTIFICAÇÕES",
+    "eduTitle": "FORMAÇÃO E CERTIFICADOS",
     "education": [
       "Tecnólogo em Jogos Digitais, FIAP | 2019 – 2020",
-      "Certificados profissionais FIAP: Desenvolvimento Mobile & Modelagem 3D | Programação Web & Design de Interface | Engines, Marketing Digital & Empreendedorismo | Scripting & Animação para Jogos Digitais"
+      "Certificados profissionais FIAP: Desenvolvimento de Apps Mobile e Modelagem 3D | Programação Web e Design de UI | Game Engines, Marketing e Empreendedorismo | Scripting e Animação para Jogos Digitais"
     ]
   }
 }

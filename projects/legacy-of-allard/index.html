@@ -5,9 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Legacy of Allard · Case Study · Reaperborn Forge</title>
   <meta name="description" content="Legacy of Allard: a tactical multiplayer RPG built around parameterized abilities, a cross-class build system and destructible terrain. Case study by Otávio Antonio, Game Designer.">
+  <link rel="canonical" href="https://reaperbornforge.github.io/projects/legacy-of-allard/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://reaperbornforge.github.io/projects/legacy-of-allard/">
   <meta property="og:title" content="Legacy of Allard · Case Study">
   <meta property="og:description" content="A tactical multiplayer RPG built around parameterized abilities, a cross-class build system and destructible terrain as a tactical resource.">
-  <meta property="og:image" content="/assets/Legacy_of_Allard_itch_cover_630x500.png">
+  <meta property="og:image" content="https://reaperbornforge.github.io/assets/Legacy_of_Allard_itch_cover_630x500.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -74,7 +77,7 @@
           <div class="case-meta case-meta-hvc">
             <div class="case-meta-cell">
               <div class="case-meta-key"><span class="i18n-en">Role</span><span class="i18n-pt">Papel</span></div>
-              <div class="case-meta-val"><span class="i18n-en">Game Designer &amp; Unity Developer (Co-founder). Multiplayer backend by my co-founder</span><span class="i18n-pt">Game Designer &amp; Unity Developer (Cofundador). Backend de multiplayer a cargo do cofundador</span></div>
+              <div class="case-meta-val"><span class="i18n-en">Game Designer (Co-founder). Programming and multiplayer backend by my co-founder</span><span class="i18n-pt">Game Designer (Cofundador). Programação e backend de multiplayer a cargo do cofundador</span></div>
             </div>
             <div class="case-meta-cell">
               <div class="case-meta-key"><span class="i18n-en">Period</span><span class="i18n-pt">Período</span></div>
@@ -106,8 +109,8 @@
     </section>
 
     <aside class="evidence-note" aria-label="Project status">
-      <p class="i18n-en">Co-founded with a programming/backend partner, who owns the multiplayer backend. This portfolio describes my design and Unity contribution. Release date: to be announced.</p>
-      <p class="i18n-pt">Projeto cofundado com um sócio de programação e backend, responsável pelo backend de multiplayer. Este portfólio descreve minha contribuição em design e em Unity. Data de lançamento: a anunciar.</p>
+      <p class="i18n-en">Co-founded with a programming/backend partner, who owns the multiplayer backend. This portfolio describes my game design work. Release date: to be announced.</p>
+      <p class="i18n-pt">Projeto cofundado com um sócio de programação e backend, responsável pelo backend de multiplayer. Este portfólio descreve meu trabalho de game design. Data de lançamento: a anunciar.</p>
       <p><a href="https://store.steampowered.com/app/2378100/Legacy_of_Allard/" target="_blank" rel="noreferrer">Steam ↗</a> · <time datetime="2026-11-16">2026-11-16</time></p>
     </aside>
     <nav class="case-jump" aria-label="legacy-of-allard sections"><a href="#context"><span class="i18n-en">Context</span><span class="i18n-pt">Contexto</span></a><a href="#decisions"><span class="i18n-en">Design decisions</span><span class="i18n-pt">Decisões</span></a><a href="#process"><span class="i18n-en">Process</span><span class="i18n-pt">Processo</span></a><a href="#result"><span class="i18n-en">Results</span><span class="i18n-pt">Resultados</span></a><a href="#different"><span class="i18n-en">Lessons</span><span class="i18n-pt">Aprendizados</span></a></nav>
@@ -120,8 +123,8 @@
         <span class="section-line"></span>
       </div>
       <div class="case-body">
-        <p class="i18n-en case-lead">Legacy of Allard started as a team of about ten people. As funding dried up, people left one by one, and for a long stretch now it has been just me and my co-founder Yasin keeping it alive, me on design, Yasin on programming and backend, including the current migration of our netcode to Photon Fusion. The Steam page is live, but there's nothing downloadable yet. The WebGL alpha is playable and gives a real sense of the game, but it's a dated build compared to where development is today, more a sneak peek than a demo. The stakes were never really about a launch date, they were about whether two people could keep a ten-person-scoped game moving forward without either of us burning out or the vision shrinking to fit our reduced capacity.</p>
-        <p class="i18n-pt case-lead">Legacy of Allard começou com um time de cerca de dez pessoas. Conforme a verba secou, as pessoas foram saindo uma a uma, e há um bom tempo somos só eu e meu sócio Yasin mantendo o projeto vivo, eu no design, Yasin na programação e no backend, incluindo a migração atual do nosso netcode para o Photon Fusion. A página da Steam está no ar, mas ainda não tem nada disponível pra download. O alpha em WebGL é jogável e dá uma noção real do jogo, mas é uma build defasada perto de onde o desenvolvimento está hoje, mais um vislumbre do que uma demo. O risco nunca foi sobre data de lançamento, foi sobre se duas pessoas conseguiriam manter de pé um jogo dimensionado pra dez sem que nenhum dos dois se esgotasse ou a visão encolhesse pra caber na nossa capacidade reduzida.</p>
+        <p class="i18n-en case-lead">Legacy of Allard started as a team of about ten people. As funding dried up, people left one by one, and for a long stretch now it has been just me and my co-founder Yasin keeping it alive, me on design, Yasin on programming and backend, including the current migration of our netcode to Photon Fusion. The Steam page is live, but there's nothing downloadable yet. The WebGL alpha is playable and gives a real sense of the game, but it's a dated build compared to where development is today, more a sneak peek than a demo. The stakes were about production decisions. With two people, the work was to prioritize and cut scope so the game could keep moving forward without either of us burning out.</p>
+        <p class="i18n-pt case-lead">Legacy of Allard começou com um time de cerca de dez pessoas. Conforme a verba secou, as pessoas foram saindo uma a uma, e há um bom tempo somos só eu e meu sócio Yasin mantendo o projeto vivo, eu no design, Yasin na programação e no backend, incluindo a migração atual do nosso netcode para o Photon Fusion. A página da Steam está no ar, mas ainda não tem nada disponível pra download. O alpha em WebGL é jogável e dá uma noção real do jogo, mas é uma build defasada perto de onde o desenvolvimento está hoje, mais um vislumbre do que uma demo. O que estava em jogo eram decisões de produção. Com duas pessoas, o trabalho era priorizar e cortar escopo para o jogo seguir em frente sem que nenhum dos dois se esgotasse.</p>
       </div>
     </section>
 

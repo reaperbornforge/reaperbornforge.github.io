@@ -4,9 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Otávio Antonio · Game Designer · Reaperborn Forge</title>
-  <meta name="description" content="Otávio Antonio — Game Designer and Unity Developer. Gameplay, progression and F2P systems, with playable projects and technical case studies.">
-  <meta property="og:title" content="Reaperborn Forge">
-  <meta property="og:description" content="Game design, playable projects and technical case studies by Otávio Antonio.">
+  <meta name="description" content="Otávio Antonio, Game Designer and Unity Developer. Gameplay, progression and F2P systems, with playable projects and technical case studies.">
+  <link rel="canonical" href="https://reaperbornforge.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reaperbornforge.github.io/">
+  <meta property="og:title" content="Otávio Antonio · Game Designer · Reaperborn Forge">
+  <meta property="og:description" content="Game Designer portfolio: gameplay, progression and F2P systems, with playable projects and case studies by Otávio Antonio. Studio view: ?view=studio.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -1058,6 +1061,25 @@
       padding-left: 20px;
     }
 
+    .rec-highlight {
+      max-width: 680px;
+      margin-top: 28px;
+      padding: 18px 22px;
+      border: 1px solid rgba(200,16,46,.35);
+      background: rgba(200,16,46,.06);
+    }
+    .rec-highlight-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: #C8102E;
+      margin-bottom: 8px;
+    }
+    .rec-highlight p { font-size: 15px; line-height: 1.6; color: rgba(232,228,216,.82); font-weight: 300; }
+    .rec-highlight a { display: inline-block; margin-top: 10px; font-size: 13px; color: #e01530; text-decoration: none; }
+    .rec-highlight a:hover { text-decoration: underline; }
+
     /* Recruiter sections */
     .rec-section {
       padding: 80px 64px;
@@ -1866,6 +1888,12 @@
       </div>
       <p class="rec-summary i18n-en">Designing games since 2022, from a published Android arcade game to playable prototypes in Unity. My work covers gameplay, progression, economy design and iteration through playtesting. Legacy of Allard is a collaborative project with a Steam page; it has not been released on Steam.</p>
       <p class="rec-summary i18n-pt">Projetando jogos desde 2022, de um arcade publicado para Android a protótipos jogáveis em Unity. Meu trabalho inclui gameplay, progressão, design de economia e iteração por playtest. Legacy of Allard é um projeto colaborativo com página na Steam; ainda não foi lançado na plataforma.</p>
+      <aside class="rec-highlight" aria-labelledby="rec-highlight-label">
+        <div class="rec-highlight-label" id="rec-highlight-label"><span class="i18n-en">Highlight · Tiny Ruins Tycoon · cost curve fix</span><span class="i18n-pt">Destaque · Tiny Ruins Tycoon · correção da curva de custo</span></div>
+        <p class="i18n-en">Production grew about 1.316x per level against a cost multiplier of 1.15x, so one building's payback fell from about 61 s to about 9 s by level 15. I raised the multiplier to about 1.38, and payback now rises from about 61 s to about 118 s. This is a simulation result, with no validation from outside players.</p>
+        <p class="i18n-pt">A produção crescia cerca de 1,316x por nível contra um multiplicador de custo de 1,15x, então o retorno de uma construção caía de cerca de 61 s para cerca de 9 s no nível 15. Elevei o multiplicador para cerca de 1,38, e o retorno agora sobe de cerca de 61 s para cerca de 118 s. É resultado de simulação, sem validação com jogadores externos.</p>
+        <a href="/projects/tiny-ruins-tycoon/"><span class="i18n-en">Read the case study</span><span class="i18n-pt">Ler o estudo de caso</span> →</a>
+      </aside>
       <div class="rec-hire-actions" style="margin-top:28px;">
         <a class="rec-hire-btn primary" href="#rec-projects"><span class="i18n-en">Selected work</span><span class="i18n-pt">Projetos selecionados</span> →</a>
         <a download="Otavio_Rosindo_CV_Game_Designer_EN.pdf" class="rec-hire-btn secondary i18n-en" href="assets/cv/Otavio_Rosindo_CV_Game_Designer_EN.pdf">Resume PDF →</a>
@@ -1883,48 +1911,10 @@
       </div>
       <div class="rec-projects-grid">
 
-        <!-- Legacy of Allard -->
-        <article class="rec-card">
-          <div class="rec-card-cover"><img src="assets/Legacy_of_Allard_itch_cover_630x500.png" alt="Legacy of Allard cover art" loading="lazy" width="630" height="500"></div>
-          <div class="rec-card-num"><span class="i18n-en">PROJECT</span><span class="i18n-pt">PROJETO</span> · I</div>
-          <h3 class="rec-card-title">Legacy of Allard</h3>
-          <div class="rec-card-role"><span class="i18n-en">Role · Game Designer &amp; Unity Developer (Co-founder) · Multiplayer backend by my co-founder</span><span class="i18n-pt">Papel · Game Designer &amp; Unity Developer (Cofundador) · Backend de multiplayer a cargo do cofundador</span></div>
-          <div class="rec-card-kind"><span class="i18n-en">Tactical Multiplayer RPG · PC · May 2022 – Present</span><span class="i18n-pt">RPG Tático Multiplayer · PC · Mai 2022 – Presente</span></div>
-          <div class="rec-card-status"><span class="i18n-en">Status · In development · Steam page up, release date TBA</span><span class="i18n-pt">Status · Em desenvolvimento · Página na Steam, lançamento a anunciar</span></div>
-          <div class="rec-card-block">
-            <div class="rec-card-label"><span class="i18n-en">Problem</span><span class="i18n-pt">Problema</span></div>
-            <p class="rec-card-text i18n-en">A tactical RPG built around a class-crossing build system and destructible terrain as a tactical resource. It started as a team of about ten. As funding dried up the team shrank to two, and the open question became whether a ten-person-scoped game could keep moving forward on two people without the vision shrinking to match.</p>
-            <p class="rec-card-text i18n-pt">Um RPG tático construído em torno de um sistema de build que cruza classes e terreno destrutível como recurso tático. Começou com um time de cerca de dez pessoas. Conforme a verba secou o time encolheu pra dois, e a pergunta em aberto virou se um jogo dimensionado pra dez conseguiria seguir em frente com duas pessoas sem a visão encolher junto.</p>
-          </div>
-          <div class="rec-card-block">
-            <div class="rec-card-label"><span class="i18n-en">Proof</span><span class="i18n-pt">Prova</span></div>
-            <p class="rec-card-text i18n-en">Designed class kits, parameterized abilities and cross-class build choices in a collaborative Unity RPG. A WebGL alpha and Steam page showcase the project. Backend and networking are led by my programming co-founder; I contributed on programming and UI (environmental hazards, the tutorial level and steps of the Photon Fusion migration). Steam release date: to be announced.</p>
-            <p class="rec-card-text i18n-pt">Design de kits de classes, habilidades parametrizadas e escolhas de build entre classes em um RPG colaborativo em Unity. Um alpha WebGL e a página na Steam apresentam o projeto. Backend e rede são liderados pelo meu sócio de programação; contribuí em programação e UI (hazards de ambiente, fase de tutorial e etapas da migração para Photon Fusion). Lançamento na Steam: a anunciar.</p>
-          </div>
-          <div class="rec-card-block">
-            <div class="rec-card-label"><span class="i18n-en">Design systems</span><span class="i18n-pt">Sistemas de design</span></div>
-            <ul class="rec-systems i18n-en"><li>Class kits with distinct tactical roles</li><li>Parameterized abilities (data-driven tuning)</li><li>Cross-class build choices</li><li>Destructible terrain as a tactical resource</li></ul>
-            <ul class="rec-systems i18n-pt"><li>Kits de classe com papéis táticos distintos</li><li>Habilidades parametrizadas (ajuste por dados)</li><li>Escolhas de build entre classes</li><li>Terreno destrutível como recurso tático</li></ul>
-          </div>
-          <div class="rec-card-foot">
-            <a class="rec-play-btn" href="https://game.playallard.com" target="_blank" rel="noreferrer" aria-label="Play the Legacy of Allard alpha">
-              <span class="rec-play-icon" aria-hidden="true">▶</span><span class="i18n-en">Play</span><span class="i18n-pt">Jogar</span>
-            </a>
-            <span class="rec-play-where"><span class="i18n-en">Browser alpha · WebGL</span><span class="i18n-pt">Alpha no navegador · WebGL</span></span>
-            <div class="rec-card-links">
-              <a href="https://store.steampowered.com/app/2378100/Legacy_of_Allard/" target="_blank" rel="noreferrer" class="rec-card-link secondary"><span><span class="i18n-en">Steam page</span><span class="i18n-pt">Página na Steam</span></span><span>→</span></a>
-            </div>
-            <a class="rec-card-cta" href="/projects/legacy-of-allard/">
-              <span><span class="i18n-en">Read case study</span><span class="i18n-pt">Ler o estudo de caso</span></span>
-              <span class="rec-card-cta-arrow" aria-hidden="true">→</span>
-            </a>
-          </div>
-        </article>
-
         <!-- Head Volley Clash -->
         <article class="rec-card">
           <div class="rec-card-cover"><img src="assets/Head_Volley_Clash_itch_cover_630x500.png" alt="Head Volley Clash cover art" loading="lazy" width="630" height="500"></div>
-          <div class="rec-card-num"><span class="i18n-en">PROJECT</span><span class="i18n-pt">PROJETO</span> · II</div>
+          <div class="rec-card-num"><span class="i18n-en">PROJECT</span><span class="i18n-pt">PROJETO</span> · I</div>
           <h3 class="rec-card-title">Head Volley Clash</h3>
           <div class="rec-card-role"><span class="i18n-en">Role · Solo Game Designer and Unity Developer</span><span class="i18n-pt">Papel · Game Designer e Unity Developer solo</span></div>
           <div class="rec-card-kind"><span class="i18n-en">Arcade Mobile · Android · F2P · Jan 2025 to present</span><span class="i18n-pt">Arcade Mobile · Android · F2P · Jan 2025 até hoje</span></div>
@@ -1936,8 +1926,8 @@
           </div>
           <div class="rec-card-block">
             <div class="rec-card-label"><span class="i18n-en">Proof</span><span class="i18n-pt">Prova</span></div>
-            <p class="rec-card-text i18n-en">Published on Google Play with ads and in-app purchases. Designed and implemented the arcade loop, progression, passes and cosmetic shop. The October 2026 rework went beyond visuals: new-player onboarding with anonymous sign-in, the reward and energy economy, daily missions and AI difficulty tuning, a new UI theme and working local multiplayer. It shipped in the 1.3.x updates. Online multiplayer does not exist yet. The public listing confirms a shipped Android product; historical acquisition figures are discussed separately in the case study.</p>
-            <p class="rec-card-text i18n-pt">Publicado na Google Play com anúncios e compras no aplicativo. Design e implementação do loop arcade, progressão, passes e loja de cosméticos. O rework de outubro de 2026 foi além do visual: onboarding de novos jogadores com login anônimo, economia de recompensas e energia, missões diárias e ajuste da dificuldade da IA, um novo tema de interface e multiplayer local funcional. Foi publicado nas atualizações 1.3.x. O multiplayer online ainda não existe. A página pública comprova um produto Android publicado; os números históricos de aquisição são tratados separadamente no estudo de caso.</p>
+            <p class="rec-card-text i18n-en">Published on Google Play with ads and in-app purchases. Designed and implemented the arcade loop, progression, passes and cosmetic shop. The October 2026 rework covered new-player onboarding with anonymous sign-in, the reward and energy economy, daily missions and AI difficulty tuning, a new UI theme and working local multiplayer. It shipped in the 1.3.x updates. Online multiplayer does not exist yet. The player base is small and organic, with no marketing and no revenue.</p>
+            <p class="rec-card-text i18n-pt">Publicado na Google Play com anúncios e compras no aplicativo. Design e implementação do loop arcade, progressão, passes e loja de cosméticos. O rework de outubro de 2026 cobriu onboarding de novos jogadores com login anônimo, economia de recompensas e energia, missões diárias e ajuste da dificuldade da IA, um novo tema de interface e multiplayer local funcional. Foi publicado nas atualizações 1.3.x. O multiplayer online ainda não existe. A base de jogadores é pequena e orgânica, sem marketing e sem receita.</p>
           </div>
           <div class="rec-card-block">
             <div class="rec-card-label"><span class="i18n-en">Design systems</span><span class="i18n-pt">Sistemas de design</span></div>
@@ -1959,7 +1949,7 @@
         <!-- Tiny Ruins Tycoon -->
         <article class="rec-card">
           <div class="rec-card-cover"><img src="assets/Tiny_Ruins_Tycoon_itch_cover_630x500.png" alt="Tiny Ruins Tycoon cover art" loading="lazy" width="630" height="500"></div>
-          <div class="rec-card-num"><span class="i18n-en">PROJECT</span><span class="i18n-pt">PROJETO</span> · III</div>
+          <div class="rec-card-num"><span class="i18n-en">PROJECT</span><span class="i18n-pt">PROJETO</span> · II</div>
           <h3 class="rec-card-title">Tiny Ruins Tycoon</h3>
           <div class="rec-card-role"><span class="i18n-en">Role · Solo Game Designer &amp; Unity Developer</span><span class="i18n-pt">Papel · Game Designer &amp; Unity Developer solo</span></div>
           <div class="rec-card-kind"><span class="i18n-en">Cozy Idle Economy · Mobile/PC · Unity 6 · C# · ScriptableObjects</span><span class="i18n-pt">Idle Cozy de Economia · Mobile/PC · Unity 6 · C# · ScriptableObjects</span></div>
@@ -1985,6 +1975,44 @@
             </a>
             <span class="rec-play-where"><span class="i18n-en">itch.io · Playable MVP</span><span class="i18n-pt">itch.io · MVP jogável</span></span>
             <a class="rec-card-cta" href="/projects/tiny-ruins-tycoon/">
+              <span><span class="i18n-en">Read case study</span><span class="i18n-pt">Ler o estudo de caso</span></span>
+              <span class="rec-card-cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Legacy of Allard -->
+        <article class="rec-card">
+          <div class="rec-card-cover"><img src="assets/Legacy_of_Allard_itch_cover_630x500.png" alt="Legacy of Allard cover art" loading="lazy" width="630" height="500"></div>
+          <div class="rec-card-num"><span class="i18n-en">PROJECT</span><span class="i18n-pt">PROJETO</span> · III</div>
+          <h3 class="rec-card-title">Legacy of Allard</h3>
+          <div class="rec-card-role"><span class="i18n-en">Role · Game Designer (Co-founder) · Programming and multiplayer backend by my co-founder</span><span class="i18n-pt">Papel · Game Designer (Cofundador) · Programação e backend de multiplayer a cargo do cofundador</span></div>
+          <div class="rec-card-kind"><span class="i18n-en">Tactical Multiplayer RPG · PC · May 2022 – Present</span><span class="i18n-pt">RPG Tático Multiplayer · PC · Mai 2022 – Presente</span></div>
+          <div class="rec-card-status"><span class="i18n-en">Status · In development · Steam page up, release date TBA</span><span class="i18n-pt">Status · Em desenvolvimento · Página na Steam, lançamento a anunciar</span></div>
+          <div class="rec-card-block">
+            <div class="rec-card-label"><span class="i18n-en">Problem</span><span class="i18n-pt">Problema</span></div>
+            <p class="rec-card-text i18n-en">A tactical RPG built around a class-crossing build system and destructible terrain as a tactical resource. It started with a team of about ten. When funding ran out the team shrank to two, so the production work became deciding what to prioritize and what to cut so the game could keep moving forward with two people.</p>
+            <p class="rec-card-text i18n-pt">Um RPG tático construído em torno de um sistema de build que cruza classes e terreno destrutível como recurso tático. Começou com um time de cerca de dez pessoas. Quando a verba acabou, o time ficou com duas, e o trabalho de produção passou a ser decidir o que priorizar e o que cortar para o jogo seguir em frente com duas pessoas.</p>
+          </div>
+          <div class="rec-card-block">
+            <div class="rec-card-label"><span class="i18n-en">Proof</span><span class="i18n-pt">Prova</span></div>
+            <p class="rec-card-text i18n-en">Designed class kits, parameterized abilities and cross-class build choices for a collaborative Unity RPG. A WebGL alpha and a Steam page showcase the project. My role is game design. Programming, networking and the multiplayer backend belong to my co-founder. Steam release date: to be announced.</p>
+            <p class="rec-card-text i18n-pt">Design de kits de classes, habilidades parametrizadas e escolhas de build entre classes para um RPG colaborativo em Unity. Um alpha WebGL e a página na Steam apresentam o projeto. Meu papel é o game design. Programação, rede e backend de multiplayer são do meu cofundador. Lançamento na Steam: a anunciar.</p>
+          </div>
+          <div class="rec-card-block">
+            <div class="rec-card-label"><span class="i18n-en">Design systems</span><span class="i18n-pt">Sistemas de design</span></div>
+            <ul class="rec-systems i18n-en"><li>Class kits with distinct tactical roles</li><li>Parameterized abilities (data-driven tuning)</li><li>Cross-class build choices</li><li>Destructible terrain as a tactical resource</li></ul>
+            <ul class="rec-systems i18n-pt"><li>Kits de classe com papéis táticos distintos</li><li>Habilidades parametrizadas (ajuste por dados)</li><li>Escolhas de build entre classes</li><li>Terreno destrutível como recurso tático</li></ul>
+          </div>
+          <div class="rec-card-foot">
+            <a class="rec-play-btn" href="https://game.playallard.com" target="_blank" rel="noreferrer" aria-label="Play the Legacy of Allard alpha">
+              <span class="rec-play-icon" aria-hidden="true">▶</span><span class="i18n-en">Play</span><span class="i18n-pt">Jogar</span>
+            </a>
+            <span class="rec-play-where"><span class="i18n-en">Browser alpha · WebGL</span><span class="i18n-pt">Alpha no navegador · WebGL</span></span>
+            <div class="rec-card-links">
+              <a href="https://store.steampowered.com/app/2378100/Legacy_of_Allard/" target="_blank" rel="noreferrer" class="rec-card-link secondary"><span><span class="i18n-en">Steam page</span><span class="i18n-pt">Página na Steam</span></span><span>→</span></a>
+            </div>
+            <a class="rec-card-cta" href="/projects/legacy-of-allard/">
               <span><span class="i18n-en">Read case study</span><span class="i18n-pt">Ler o estudo de caso</span></span>
               <span class="rec-card-cta-arrow" aria-hidden="true">→</span>
             </a>

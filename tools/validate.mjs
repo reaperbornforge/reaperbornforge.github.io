@@ -73,7 +73,7 @@ for(const file of ['cv/Otavio_Rosindo_CV_Game_Designer_EN.pdf','cv/Otavio_Rosind
   const text=content.items.map(i=>i.str).join(' ');
   for(const project of ['Head Volley Clash','Legacy of Allard','Tiny Ruins Tycoon','Escape Adventure']) assert(text.includes(project),`${file}: ${project}`);
   for(const phrase of ['otaviorosindo@gmail.com']) assert(text.includes(phrase),`${file}: ${phrase}`);
-  assert(!/35K|35 mil|40 MAU|setup-and-detonate|setup e detonação/.test(text),`${file}: stale claims`);
+  assert(!/35K|35 mil|35[.,]198|86[,.]5|13[,.]5%|40 MAU|setup-and-detonate|setup e detonação/.test(text),`${file}: stale claims`);
   for(const item of content.items) if(item.transform) assert(item.transform[5]>15 && item.transform[5]<825,`${file}: content inside page`);
   assert((await page.getAnnotations()).filter(a=>a.subtype==='Link').length>=2,`${file}: clickable links`);
 }
