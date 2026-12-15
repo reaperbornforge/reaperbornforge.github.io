@@ -49,14 +49,14 @@
       {
         "name": "Legacy of Allard",
         "url": "/projects/legacy-of-allard/",
-        "role": "Game Designer & Unity Developer (Co-founder)",
+        "role": "Game Designer (Co-founder)",
         "period": "May 2022 – Present",
-        "meta": "Turn-based tactical multiplayer RPG | PC | Unity, Photon PUN2; backend by co-founder",
+        "meta": "Turn-based tactical multiplayer RPG | PC | Unity, Photon PUN2; programming and backend by co-founder",
         "bullets": [
           "Designed a five-class roster with parameterized abilities, a cross-class debuff system (Fire, Frost, Venom, Shadow, Arcane) and the Sliver build system (four ability slots, each from any class).",
           "Designed destructible terrain as a tactical resource: Critical hits widen the destruction radius, while support, buff and control abilities destroy none. Set the mana curve (starts at 1, +1 per round, cap 10).",
           "Audited ability tooltips: found 8 damage abilities that hid their numbers and raised Portuguese coverage from 23 to 151 entries.",
-          "Delivered the full GDD (systems, abilities, economy), a playable WebGL alpha and a Steam page open for wishlists."
+          "Wrote the full GDD (systems, abilities, economy); the project has a playable WebGL alpha and a Steam page open for wishlists."
         ]
       },
       {
@@ -126,14 +126,14 @@
       {
         "name": "Legacy of Allard",
         "url": "/projects/legacy-of-allard/",
-        "role": "Game Designer e Desenvolvedor Unity (cofundador)",
+        "role": "Game Designer (cofundador)",
         "period": "mai 2022 – atual",
-        "meta": "RPG tático multiplayer por turnos | PC | Unity, Photon PUN2; backend pelo cofundador",
+        "meta": "RPG tático multiplayer por turnos | PC | Unity, Photon PUN2; programação e backend pelo cofundador",
         "bullets": [
           "Projetei um elenco de cinco classes com habilidades parametrizadas, um sistema de debuffs entre classes (Fire, Frost, Venom, Shadow, Arcane) e o sistema de build Sliver (quatro espaços de habilidade, cada um de qualquer classe).",
           "Projetei o terreno destrutível como recurso tático: acertos críticos ampliam o raio de destruição, enquanto habilidades de suporte, buff e controle não destroem nada. Defini a curva de mana (começa em 1, +1 por rodada, limite 10).",
           "Auditei os tooltips de habilidades: encontrei 8 habilidades de dano que escondiam seus números e ampliei a cobertura em português de 23 para 151 entradas.",
-          "Entreguei o GDD completo (sistemas, habilidades, economia), um alpha jogável em WebGL e a página na Steam aberta para wishlists."
+          "Escrevi o GDD completo (sistemas, habilidades, economia); o projeto tem um alpha jogável em WebGL e página na Steam aberta para wishlists."
         ]
       },
       {
