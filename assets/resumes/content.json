@@ -13,16 +13,30 @@
     "headline": "Game Designer | Systems, Economy & Gameplay | Unity & C#",
     "contact": "Brazil | Remote / Relocation",
     "summaryTitle": "SUMMARY",
-    "summary": "Game Designer focused on gameplay systems, progression and free-to-play economy, with hands-on Unity implementation from GDD to prototype, playtest and balance iteration. Published a F2P mobile game on Google Play as sole designer and developer (three-currency economy, 10-tier pass, energy and daily missions), co-founded and designed a tactical multiplayer RPG with a Steam page open for wishlists, balanced an idle-game economy through simulation, and built a playable 2D action-platformer prologue. Independent developer since 2022; targeting junior Game Designer, Systems Designer and Gameplay Designer roles, remote or with relocation.",
+    "summary": "Game Designer focused on gameplay systems, progression and free-to-play economy, with hands-on Unity implementation from GDD to prototype, playtest and balance iteration. Designed and helped develop Legacy of Allard, a team-built free-to-play tactical artillery RPG with 5 classes, 79 abilities and a cross-class build system, now opening beta sign-ups ahead of its Steam release. Published a F2P mobile game on Google Play as sole designer and developer (three-currency economy, 10-tier pass, energy and daily missions), balanced an idle-game economy through simulation, and built a playable 2D action-platformer prologue. Independent developer since 2022; targeting junior Game Designer, Systems Designer and Gameplay Designer roles, remote or with relocation.",
     "skillsTitle": "SKILLS",
     "skills": [
       "Design: Systems design; economy and progression design; F2P monetization (IAP, rewarded ads, passes); balancing and balance validation by simulation; gameplay, combat and ability design; level design; GDD writing; tooltip and localization audits (EN/PT-BR)",
-      "Technical: Unity and C# gameplay programming with AI assistance, ScriptableObjects, Firebase Firestore, Unity IAP and Ads, WebGL builds, Git, spreadsheets, grey-box prototyping; Photon PUN2",
+      "Technical: Unity and C# gameplay programming with AI assistance, ScriptableObjects, Firebase Firestore, Unity IAP and Ads, WebGL builds, Git, spreadsheets, grey-box prototyping; Photon",
       "Production & QA: Playtesting, bug reproduction, regression testing; Figma (wireframes), Trello (work organization)",
       "Languages: Portuguese (native) | English (full professional)"
     ],
-    "projectsTitle": "GAME DEVELOPMENT PROJECTS (Reaperborn Forge, independent studio)",
+    "projectsTitle": "GAME PROJECTS (solo projects published as Reaperborn Forge; Legacy of Allard is a team project)",
     "projects": [
+      {
+        "name": "Legacy of Allard",
+        "url": "/projects/legacy-of-allard/",
+        "role": "Game Designer & Unity Developer",
+        "period": "May 2022 – Present",
+        "meta": "Free-to-play turn-based tactical artillery RPG | PC (Steam) | Unity, C#, Photon | team project with the project owner and other contributors | playallard.com",
+        "bullets": [
+          "Designed all 5 classes and 79 abilities (Guardian, Hunter, Mage, Priest, Warrior), with parameterized effects and a cross-class debuff system (Fire, Frost, Venom, Shadow, Arcane).",
+          "Designed the Sliver build system: each hero carries four abilities taken from any class, so a single hero can mix roles from different classes.",
+          "Designed destructible terrain as a tactical resource in artillery combat: shots reshape cover and lines of fire, Critical hits widen the destruction radius, and support, buff and control abilities destroy none. Set the mana curve (starts at 1, +1 per round, cap 10).",
+          "Designed the abilities for team play in 1v1 to 3v3 PvP and PvE against bots, where one hero opens space and another exploits it.",
+          "Also worked on the Unity and C# codebase with the team. Wrote the full GDD (systems, abilities, economy) and audited ability tooltips: found 8 damage abilities that hid their numbers and raised Portuguese coverage from 23 to 151 entries. Beta sign-ups and Steam wishlist are open; release is upcoming."
+        ]
+      },
       {
         "name": "Head Volley Clash",
         "url": "/projects/head-volley-clash/",
@@ -44,19 +58,6 @@
         "bullets": [
           "Found and fixed an inverted cost curve: production grew ~1.316x per level against a 1.15x cost multiplier, so one building's payback fell from ~61 s to ~9 s by level 15. Raised the multiplier to ~1.38 (payback now climbs from ~61 s to ~118 s), through simulation and balancing math. Simulation result, not yet validated with external players.",
           "Replaced two stacking speed floors (4x and 10x, combined 40x) with a single combined floor, closing a latent exploit."
-        ]
-      },
-      {
-        "name": "Legacy of Allard",
-        "url": "/projects/legacy-of-allard/",
-        "role": "Game Designer (Co-founder)",
-        "period": "May 2022 – Present",
-        "meta": "Turn-based tactical multiplayer RPG | PC | Unity, Photon PUN2; programming and backend by co-founder",
-        "bullets": [
-          "Designed a five-class roster with parameterized abilities, a cross-class debuff system (Fire, Frost, Venom, Shadow, Arcane) and the Sliver build system (four ability slots, each from any class).",
-          "Designed destructible terrain as a tactical resource: Critical hits widen the destruction radius, while support, buff and control abilities destroy none. Set the mana curve (starts at 1, +1 per round, cap 10).",
-          "Audited ability tooltips: found 8 damage abilities that hid their numbers and raised Portuguese coverage from 23 to 151 entries.",
-          "Wrote the full GDD (systems, abilities, economy); the project has a playable WebGL alpha and a Steam page open for wishlists."
         ]
       },
       {
@@ -90,16 +91,30 @@
     "headline": "Game Designer | Sistemas, Economia e Gameplay | Unity e C#",
     "contact": "Brasil | Remoto / Relocação",
     "summaryTitle": "RESUMO",
-    "summary": "Game Designer focado em sistemas de gameplay, progressão e economia free-to-play, com implementação prática em Unity do GDD ao protótipo, playtest e iteração de balanceamento. Publiquei um jogo mobile F2P na Google Play como único designer e desenvolvedor (economia de três moedas, passe de 10 níveis, energia e missões diárias), cofundei e projetei um RPG tático multiplayer com página na Steam aberta para wishlists, balanceei a economia de um jogo idle por simulação e construí um prólogo jogável de plataforma de ação 2D. Desenvolvedor independente desde 2022; buscando vagas júnior de Game Designer, Systems Designer e Gameplay Designer, remotas ou com relocação.",
+    "summary": "Game Designer focado em sistemas de gameplay, progressão e economia free-to-play, com implementação prática em Unity do GDD ao protótipo, playtest e iteração de balanceamento. Projetei e ajudei a desenvolver o Legacy of Allard, RPG tático de artilharia free-to-play feito em equipe, com 5 classes, 79 habilidades e um sistema de build entre classes, com inscrições para o beta abertas antes do lançamento na Steam. Publiquei um jogo mobile F2P na Google Play como único designer e desenvolvedor (economia de três moedas, passe de 10 níveis, energia e missões diárias), balanceei a economia de um jogo idle por simulação e construí um prólogo jogável de plataforma de ação 2D. Desenvolvedor independente desde 2022; buscando vagas júnior de Game Designer, Systems Designer e Gameplay Designer, remotas ou com relocação.",
     "skillsTitle": "COMPETÊNCIAS",
     "skills": [
       "Design: Design de sistemas; design de economia e progressão; monetização F2P (IAP, anúncios recompensados, passes); balanceamento e validação por simulação; design de gameplay, combate e habilidades; level design; escrita de GDD; auditoria de tooltips e localização (EN/PT-BR)",
-      "Técnico: Programação de gameplay em Unity e C# com assistência de IA, ScriptableObjects, Firebase Firestore, Unity IAP e Ads, builds WebGL, Git, planilhas, prototipação grey-box; Photon PUN2",
+      "Técnico: Programação de gameplay em Unity e C# com assistência de IA, ScriptableObjects, Firebase Firestore, Unity IAP e Ads, builds WebGL, Git, planilhas, prototipação grey-box; Photon",
       "Produção e QA: Playtesting, reprodução de bugs, testes de regressão; Figma (wireframes), Trello (organização do trabalho)",
       "Idiomas: Português (nativo) | Inglês (profissional completo)"
     ],
-    "projectsTitle": "PROJETOS DE JOGOS (Reaperborn Forge, estúdio independente)",
+    "projectsTitle": "PROJETOS DE JOGOS (solo, publicados como Reaperborn Forge; Legacy of Allard é projeto em equipe)",
     "projects": [
+      {
+        "name": "Legacy of Allard",
+        "url": "/projects/legacy-of-allard/",
+        "role": "Game Designer e Desenvolvedor Unity",
+        "period": "mai 2022 – atual",
+        "meta": "RPG tático de artilharia por turnos, free-to-play | PC (Steam) | Unity, C#, Photon | projeto em equipe com o dono do projeto e outros colaboradores | playallard.com",
+        "bullets": [
+          "Projetei as 5 classes e as 79 habilidades (Guardian, Hunter, Mage, Priest, Warrior), com efeitos parametrizados e um sistema de debuffs entre classes (Fire, Frost, Venom, Shadow, Arcane).",
+          "Projetei o sistema de build Sliver: cada herói leva quatro habilidades de qualquer classe, então um mesmo herói pode misturar papéis de classes diferentes.",
+          "Projetei o terreno destrutível como recurso tático no combate de artilharia: os tiros remodelam coberturas e linhas de tiro, acertos críticos ampliam o raio de destruição, e habilidades de suporte, buff e controle não destroem nada. Defini a curva de mana (começa em 1, +1 por rodada, limite 10).",
+          "Projetei as habilidades para o jogo em equipe em 1v1 a 3v3, PvP e PvE contra bots, em que um herói abre espaço e outro aproveita.",
+          "Também trabalhei no código em Unity e C# com a equipe. Escrevi o GDD completo (sistemas, habilidades, economia) e auditei os tooltips: encontrei 8 habilidades de dano que escondiam seus números e ampliei a cobertura em português de 23 para 151 entradas. Inscrições para o beta e wishlist na Steam abertas; lançamento em breve."
+        ]
+      },
       {
         "name": "Head Volley Clash",
         "url": "/projects/head-volley-clash/",
@@ -121,19 +136,6 @@
         "bullets": [
           "Encontrei e corrigi uma curva de custo invertida: a produção crescia ~1,316x por nível contra um multiplicador de custo de 1,15x, então o retorno de um prédio caía de ~61 s para ~9 s no nível 15. Elevei o multiplicador para ~1,38 (o retorno agora sobe de ~61 s para ~118 s), com simulação e matemática de balanceamento. Resultado de simulação, ainda sem validação com jogadores externos.",
           "Troquei dois pisos de velocidade que se acumulavam (4x e 10x, juntos 40x) por um piso único combinado, fechando um exploit latente."
-        ]
-      },
-      {
-        "name": "Legacy of Allard",
-        "url": "/projects/legacy-of-allard/",
-        "role": "Game Designer (cofundador)",
-        "period": "mai 2022 – atual",
-        "meta": "RPG tático multiplayer por turnos | PC | Unity, Photon PUN2; programação e backend pelo cofundador",
-        "bullets": [
-          "Projetei um elenco de cinco classes com habilidades parametrizadas, um sistema de debuffs entre classes (Fire, Frost, Venom, Shadow, Arcane) e o sistema de build Sliver (quatro espaços de habilidade, cada um de qualquer classe).",
-          "Projetei o terreno destrutível como recurso tático: acertos críticos ampliam o raio de destruição, enquanto habilidades de suporte, buff e controle não destroem nada. Defini a curva de mana (começa em 1, +1 por rodada, limite 10).",
-          "Auditei os tooltips de habilidades: encontrei 8 habilidades de dano que escondiam seus números e ampliei a cobertura em português de 23 para 151 entradas.",
-          "Escrevi o GDD completo (sistemas, habilidades, economia); o projeto tem um alpha jogável em WebGL e página na Steam aberta para wishlists."
         ]
       },
       {
